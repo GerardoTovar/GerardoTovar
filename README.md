@@ -5,7 +5,7 @@
 </h3>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&lines=Full-Stack+web+and+app+developer;Experienced+UI%2FUX+Design;4+%2B+Years+Of+Coding+Experience;Always+Learning+New+Things"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&lines=Full-Stack+web+and+app+developer;Experienced+UI%2FUX+Design;8+%2B+Years+Of+Coding+Experience;Always+Learning+New+Things"></a>
 </p>
 
 <br /><br /><br /><br />
